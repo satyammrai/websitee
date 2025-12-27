@@ -1,0 +1,278 @@
+
+import { Product, Category } from './types';
+
+export const MOCK_PRODUCTS: Product[] = [
+  {
+    id: '1',
+    name: '2 States Save The Date',
+    price: 10000,
+    category: Category.WEDDING,
+    description: 'Bespoke hand-crafted invitations featuring 24k gold leaf accents and premium Italian cardstock.',
+    images: [
+      'https://images.unsplash.com/photo-1510076857177-7470076d4098?auto=format&fit=crop&q=80&w=1200',
+      'https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&q=80&w=1200',
+      'https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?auto=format&fit=crop&q=80&w=1200'
+    ],
+    features: ['Hand-foiled', 'Wax seal included', 'Custom monogramming'],
+    isCustomizable: true,
+    rating: 4.9,
+    reviewsCount: 128,
+    inStock: true
+  },
+  {
+    id: '2',
+    name: 'Airport Placard',
+    price: 2000,
+    category: Category.WEDDING,
+    description: 'Elegant welcome signs for your guests arriving at the terminal.',
+    images: [
+      'https://images.unsplash.com/photo-1541604193435-2258a93e0973?auto=format&fit=crop&q=80&w=1200',
+      'https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=1200'
+    ],
+    features: ['Hand-stitched', 'Lay-flat binding'],
+    isCustomizable: true,
+    rating: 4.8,
+    reviewsCount: 84,
+    inStock: true
+  },
+  {
+    id: '3',
+    name: 'Baarati\'s Ahead Board',
+    price: 250,
+    category: Category.WEDDING,
+    description: 'Playful signage for the wedding procession.',
+    images: [
+      'https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=1200',
+      'https://images.unsplash.com/photo-1510076857177-7470076d4098?auto=format&fit=crop&q=80&w=1200'
+    ],
+    features: ['Italian Leather', 'Gold-plated hardware'],
+    isCustomizable: true,
+    rating: 4.7,
+    reviewsCount: 56,
+    inStock: false
+  },
+  {
+    id: '4',
+    name: 'Band Baaja Baarat Sign',
+    price: 350,
+    category: Category.WEDDING,
+    description: 'Colorful and vibrant signs for the musical entourage.',
+    images: [
+      'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&q=80&w=1200',
+      'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1200'
+    ],
+    features: ['100% Mulberry Silk'],
+    isCustomizable: false,
+    rating: 5.0,
+    reviewsCount: 32,
+    inStock: true
+  },
+  {
+    id: '5',
+    name: 'Banno Chali Sasural Sign',
+    price: 450,
+    category: Category.WEDDING,
+    description: 'Traditional signage with a modern playful twist.',
+    images: ['https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Letterpress'],
+    isCustomizable: true,
+    rating: 4.9,
+    reviewsCount: 210,
+    inStock: true
+  },
+  {
+    id: '6',
+    name: 'Bell Tag',
+    price: 6000,
+    category: Category.GIFTS,
+    description: 'Elegant tags for wedding favors or luggage.',
+    images: ['https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Heavy Crystal'],
+    isCustomizable: true,
+    rating: 4.6,
+    reviewsCount: 42,
+    inStock: true
+  },
+  {
+    id: '7',
+    name: 'Bengali Wedding Badges',
+    price: 45,
+    category: Category.WEDDING,
+    description: 'Customized badges for the bride and groom teams.',
+    images: ['https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Custom print', 'Matte finish'],
+    isCustomizable: true,
+    rating: 4.9,
+    reviewsCount: 300,
+    inStock: false
+  },
+  {
+    id: '8',
+    name: 'Bhajan Book',
+    price: 17000,
+    category: Category.GIFTS,
+    description: 'Luxury printed religious hymn books for gifting.',
+    images: ['https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Gold gilded pages', 'Silk cover'],
+    isCustomizable: true,
+    rating: 5.0,
+    reviewsCount: 12,
+    inStock: true
+  },
+  {
+    id: '9',
+    name: 'Bike Distance Save Date',
+    price: 6000,
+    category: Category.WEDDING,
+    description: 'Unique illustrations for travel-themed weddings.',
+    images: ['https://images.unsplash.com/photo-1493723843671-1d655e7d7722?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Hand-painted look'],
+    isCustomizable: true,
+    rating: 4.8,
+    reviewsCount: 95,
+    inStock: true
+  },
+  {
+    id: '10',
+    name: 'Bole Chudiyan Sign',
+    price: 250,
+    category: Category.WEDDING,
+    description: 'Iconic song-inspired signage for sangeet nights.',
+    images: ['https://images.unsplash.com/photo-1518005020250-685945330982?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Heavy board'],
+    isCustomizable: false,
+    rating: 4.7,
+    reviewsCount: 150,
+    inStock: true
+  },
+  {
+    id: '11',
+    name: 'Custom Wax Seal Kit',
+    price: 3500,
+    category: Category.GIFTS,
+    description: 'Personalized brass seal with premium wax sticks.',
+    images: ['https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Brass stamp', 'Hand-turned handle'],
+    isCustomizable: true,
+    rating: 4.9,
+    reviewsCount: 44,
+    inStock: true
+  },
+  {
+    id: '12',
+    name: 'Luxury Velvet Box',
+    price: 4500,
+    category: Category.GIFTS,
+    description: 'Premium presentation boxes for high-end gifting.',
+    images: ['https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Silk lining', 'Magnetic closure'],
+    isCustomizable: true,
+    rating: 4.8,
+    reviewsCount: 67,
+    inStock: true
+  },
+  {
+    id: '13',
+    name: 'Hand-Painted Scarf',
+    price: 12000,
+    category: Category.DESIGNER,
+    description: 'Wearable art in 100% pure silk.',
+    images: ['https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Pure silk', 'Artist signed'],
+    isCustomizable: false,
+    rating: 5.0,
+    reviewsCount: 8,
+    inStock: true
+  },
+  {
+    id: '14',
+    name: 'Designer Keyring',
+    price: 1500,
+    category: Category.DESIGNER,
+    description: 'Luxury metal keyrings with enamel detailing.',
+    images: ['https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Stainless steel', 'Gift boxed'],
+    isCustomizable: true,
+    rating: 4.5,
+    reviewsCount: 120,
+    inStock: true
+  },
+  {
+    id: '15',
+    name: 'Floral Table Runner',
+    price: 2500,
+    category: Category.DESIGNER,
+    description: 'Exquisite digital prints on premium linen.',
+    images: ['https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Linen fabric', 'Washable'],
+    isCustomizable: false,
+    rating: 4.6,
+    reviewsCount: 88,
+    inStock: true
+  },
+  {
+    id: '16',
+    name: 'Monogram Stationery',
+    price: 5500,
+    category: Category.PRINTS,
+    description: 'Personalized note cards with matching envelopes.',
+    images: ['https://images.unsplash.com/photo-1510076857177-7470076d4098?auto=format&fit=crop&q=80&w=1200'],
+    features: ['300 GSM card', 'Custom logo'],
+    isCustomizable: true,
+    rating: 4.9,
+    reviewsCount: 230,
+    inStock: true
+  },
+  {
+    id: '17',
+    name: 'Artisanal Wall Art',
+    price: 25000,
+    category: Category.PRINTS,
+    description: 'Limited edition archival giclee prints.',
+    images: ['https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?auto=format&fit=crop&q=80&w=1200'],
+    features: ['UV resistant ink', 'Certified authenticity'],
+    isCustomizable: false,
+    rating: 5.0,
+    reviewsCount: 5,
+    inStock: true
+  },
+  {
+    id: '18',
+    name: 'Wedding Fan Menu',
+    price: 150,
+    category: Category.WEDDING,
+    description: 'Double functional fan-style menus for summer weddings.',
+    images: ['https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Wooden handle', 'Die-cut shape'],
+    isCustomizable: true,
+    rating: 4.7,
+    reviewsCount: 412,
+    inStock: true
+  },
+  {
+    id: '19',
+    name: 'Heritage Photo Album',
+    price: 35000,
+    category: Category.PRINTS,
+    description: 'The ultimate heirloom to preserve your life stories.',
+    images: ['https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Leather bound', 'Italian paper'],
+    isCustomizable: true,
+    rating: 5.0,
+    reviewsCount: 3,
+    inStock: true
+  },
+  {
+    id: '20',
+    name: 'Designer Desk Tray',
+    price: 8500,
+    category: Category.DESIGNER,
+    description: 'Acrylic trays with embedded artist prints.',
+    images: ['https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=1200'],
+    features: ['Anti-scratch acrylic', 'High gloss'],
+    isCustomizable: false,
+    rating: 4.6,
+    reviewsCount: 19,
+    inStock: true
+  }
+];
